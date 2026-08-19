@@ -30,3 +30,12 @@ Consulta-Clima/
 ├── index.html
 ├── ind13.css
 └── ind13.js
+```
+
+## Instalação
+
+1. Clone o repositório.
+
+2. Instale as dependências.
+
+3. Rode a aplicação.
