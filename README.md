@@ -39,3 +39,7 @@ Consulta-Clima/
 2. Instale as dependências.
 
 3. Rode a aplicação.
+
+## Autores
+
+- João Marcelo Paes Gonçalves
