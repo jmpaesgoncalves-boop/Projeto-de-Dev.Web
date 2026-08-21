@@ -36,6 +36,11 @@ Consulta-Clima/
 
 1. Clone o repositório.
 
+```bash
+   git clone https://github.com/usuario/Projeto-de-Dev.Web.git
+   cd Projeto-de-Dev.Web
+```
+
 2. Pegue uma chave de API no OpenWeather:
 
 - A apikey está com um placeholder
