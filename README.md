@@ -36,17 +36,16 @@ Consulta-Clima/
 
 1. Clone o repositório.
 
-2. Instale as dependências.
+2. Pegue uma chave de API no OpenWeather:
 
-3. Rode a aplicação.
-
-4. Pegue uma chave de API gratuita no OpenWeather:
-
-- A api_key está com um placeholder
+- A apikey está com um placeholder
 - Crie uma conta em openweathermap.org/api
 - Na sua conta, acesse a aba "API keys" e copie a chave gerada
 - Novas chaves podem levar algumas horas para ativar
+- Coloque a chave gerada no lugar de "Placeholder_api_Key"
 
+3. Rode a aplicação.
+   
 ## Autores
 
 - João Marcelo Paes Gonçalves
