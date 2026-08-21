@@ -37,7 +37,7 @@ Consulta-Clima/
 1. Clone o repositório.
 
 ```bash
-   git clone https://github.com/usuario/Projeto-de-Dev.Web.git
+   git clone https://github.com/jmpaesgoncalves-boop/Projeto-de-Dev.Web.git
    cd Projeto-de-Dev.Web
 ```
 
